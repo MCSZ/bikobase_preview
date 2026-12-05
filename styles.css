@@ -1,0 +1,75 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    background: #f9f9f9;
+    color: #333;
+    line-height: 1.6;
+    margin: 0;
+}
+
+header {
+    text-align: center;
+    padding: 20px 0;
+}
+
+.title {
+    font-family: 'Montserrat', sans-serif;
+    color: #0056b3;
+    font-size: 2.5em;
+}
+
+.description {
+    color: #666;
+    font-size: 1.2em;
+}
+
+.search-section {
+    text-align: center;
+    padding: 20px;
+}
+
+#search-bar {
+    padding: 10px;
+    width: 50%;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+#search-button {
+    padding: 10px 20px;
+    background: #0056b3;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#help-icon {
+    margin-left: 10px;
+    font-size: 1.5em;
+    cursor: pointer;
+}
+
+.cards-section {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    width: 30%;
+    text-align: center;
+}
+
+.card h2 {
+    color: #0056b3;
+    margin-bottom: 10px;
+}
+
+.card-link {
+    color: #0056b3;
+    text-decoration: none;
+}
